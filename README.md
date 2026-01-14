@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-OAAE950107HPLCYD02
+OAAE950107HPLCYD02
